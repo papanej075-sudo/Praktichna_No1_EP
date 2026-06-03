@@ -2,7 +2,7 @@
 
 **Тема:** Найпростіші класи. Інкапсуляція та властивості в C#  
 **Проєкт:** Student Group Management System  
-**Репозиторій GitHub:** https://github.com/YOUR_USERNAME/Praktichna_No1_PIB *(замініть YOUR_USERNAME та PIB на ваші дані після push)*
+**Репозиторій GitHub:** https://github.com/papanej075-sudo/Praktichna_No1_EP
 
 ---
 

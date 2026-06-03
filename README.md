@@ -1,4 +1,4 @@
-# Student Group Management System
+# Praktichna_No1_EP — Student Group Management System
 
 Практична робота №1 — інкапсуляція та властивості в C#.
 
